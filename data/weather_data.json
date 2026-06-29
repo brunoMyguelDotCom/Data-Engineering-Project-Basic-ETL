@@ -1,0 +1,44 @@
+{
+    "coord": {
+        "lon": -51.9386,
+        "lat": -23.4253
+    },
+    "weather": [
+        {
+            "id": 803,
+            "main": "Clouds",
+            "description": "nublado",
+            "icon": "04n"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 18.62,
+        "feels_like": 18.78,
+        "temp_min": 18.62,
+        "temp_max": 18.62,
+        "pressure": 1017,
+        "humidity": 86,
+        "sea_level": 1017,
+        "grnd_level": 960
+    },
+    "visibility": 10000,
+    "wind": {
+        "speed": 3.05,
+        "deg": 38,
+        "gust": 3.86
+    },
+    "clouds": {
+        "all": 82
+    },
+    "dt": 1782701354,
+    "sys": {
+        "country": "BR",
+        "sunrise": 1782641391,
+        "sunset": 1782679916
+    },
+    "timezone": -10800,
+    "id": 3457671,
+    "name": "Maring\u00e1",
+    "cod": 200
+}
